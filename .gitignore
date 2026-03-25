@@ -1,0 +1,25 @@
+# Xcode build output
+build/
+DerivedData/
+
+# Xcode user state (machine-specific, should not be shared)
+*.xcuserstate
+xcuserdata/
+
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.build/
+*.resolved
+
+# Playgrounds
+timeline.xctimeline
+playground.xcworkspace
+
+# CocoaPods (not used, but good practice)
+Pods/
+Podfile.lock
+
+# Generated icon script (not needed in the repo)
+GenerateIcon.swift
